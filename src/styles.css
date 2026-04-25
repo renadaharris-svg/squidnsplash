@@ -1,0 +1,58 @@
+@import "tailwindcss" source("../");
+
+:root {
+  --brand-pink: #ec4899;
+  --brand-fuchsia: #d946ef;
+  --brand-sky: #0ea5e9;
+  --brand-sand: #fef3e8;
+}
+
+html,
+body {
+  margin: 0;
+  font-family: "Nunito", "Quicksand", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  color: #1f2937;
+  background: #fff7fb;
+}
+
+code {
+  font-family: Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+/* Cheery fun drop shadow for hero */
+.hero-shadow {
+  filter: drop-shadow(0 30px 40px rgba(236, 72, 153, 0.25));
+}
+
+@keyframes float-soft {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.animate-float-soft {
+  animation: float-soft 6s ease-in-out infinite;
+}
+
+@keyframes wiggle {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-3deg); }
+  75% { transform: rotate(3deg); }
+}
+
+.animate-wiggle:hover {
+  animation: wiggle 0.6s ease-in-out;
+}
+
+.pattern-wave {
+  background-image: radial-gradient(rgba(14, 165, 233, 0.15) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.bubble {
+  position: absolute;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.9), rgba(125, 196, 255, 0.45));
+  filter: blur(0.5px);
+  pointer-events: none;
+}
