@@ -111,6 +111,18 @@ function RouteComponent() {
               ))}
             </div>
           )}
+
+          <div className="mt-6 overflow-hidden rounded-[32px] ring-1 ring-slate-200 shadow-xl bg-slate-900">
+            <video
+              src="/videos/product-demo.mp4"
+              controls
+              playsInline
+              preload="metadata"
+              className="block h-full w-full"
+            >
+              Your browser does not support embedded video.
+            </video>
+          </div>
         </div>
 
         <div>
