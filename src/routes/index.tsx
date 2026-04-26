@@ -17,6 +17,7 @@ function Home() {
       <ParentTrust />
       <HowItWorks />
       <CareBand />
+      <Faq />
       <CtaBand />
     </main>
   )
@@ -627,6 +628,92 @@ function CareItem({ label, value }: { label: string; value: string }) {
       </div>
       <div className="text-slate-700">{value}</div>
     </li>
+  )
+}
+
+function Faq() {
+  const faqs = [
+    {
+      q: 'What ages are SquidnSplash caps designed for?',
+      a: 'SquidnSplash caps are made for children ages 3 and up. The built-in adjustable strap tucks inside the cap so it can be sized to fit comfortably as kids grow.',
+    },
+    {
+      q: 'Will my child’s real hair stay dry?',
+      a: 'The cap features a polyurethane shell with a waterproof inner layer. When real hair is fully tucked inside the cap and the strap is adjusted, it delivers a full splash effect that keeps hair dry during splash play and above-water fun. Underwater play is acceptable for cosplay, but we recommend the cap for splash and surface play.',
+    },
+    {
+      q: 'Is the play hair safe for my child?',
+      a: 'Yes. Girl caps use 30 inches of heat-resistant synthetic fiber that is safe to cut, curl, and style. Boy caps use 10 inches of 100% human hair. Both are securely attached to the cap so they stay in place during play.',
+    },
+    {
+      q: 'How do I clean the cap and play hair?',
+      a: 'Gentle hand wash with mild soap only, then air dry. Avoid heat drying, harsh detergents, and washing machines so the cap and play hair stay in great shape season after season.',
+    },
+    {
+      q: 'Can the play hair be styled?',
+      a: 'Absolutely — that’s a huge part of the fun. Cut it, braid it, add curls, accessorize with bows or clips. The synthetic fiber on girl caps is heat-resistant for light styling, and the human hair on boy caps can be styled like real hair.',
+    },
+    {
+      q: 'Why are the boy caps priced higher than the girl caps?',
+      a: 'Boy caps include 100% real human hair, which is a premium material and costs more than synthetic. We kept the price as approachable as possible while still giving kids and parents a real-hair experience.',
+    },
+    {
+      q: 'Is adult supervision needed?',
+      a: 'Yes. SquidnSplash caps are designed for splash play and general swim fun, and as with all water activities, an adult should always be present and supervising children around water.',
+    },
+    {
+      q: 'Will the cap stretch out or lose its shape?',
+      a: 'The polyurethane shell and adjustable strap are built to hold their shape with normal use and gentle care. Hand washing with mild soap and air drying helps the cap last longer.',
+    },
+    {
+      q: 'How is my order shipped?',
+      a: 'Once your order is placed through secure Stripe checkout, you’ll receive a confirmation email and tracking details as soon as your cap ships out.',
+    },
+  ]
+
+  return (
+    <section
+      id="faq"
+      className="bg-gradient-to-br from-pink-50 via-white to-sky-50 py-16 md:py-24"
+    >
+      <div className="mx-auto max-w-4xl px-5">
+        <div className="text-center">
+          <span className="inline-block rounded-full bg-sky-100 px-3 py-1 text-xs font-bold uppercase tracking-[0.18em] text-sky-700">
+            Parents Ask
+          </span>
+          <h2
+            className="mt-3 text-3xl md:text-5xl font-black tracking-tight"
+            style={{ fontFamily: "'Fredoka', sans-serif" }}
+          >
+            Questions parents ask before they splash
+          </h2>
+          <p className="mx-auto mt-4 max-w-2xl text-slate-600">
+            Everything you need to know about SquidnSplash caps — from fit
+            and fabric to care, safety, and styling.
+          </p>
+        </div>
+
+        <div className="mt-10 space-y-3">
+          {faqs.map((item) => (
+            <details
+              key={item.q}
+              className="group rounded-2xl border border-pink-100 bg-white p-5 shadow-sm open:shadow-md transition"
+            >
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-left font-extrabold text-slate-900">
+                <span>{item.q}</span>
+                <span
+                  aria-hidden
+                  className="flex h-7 w-7 flex-none items-center justify-center rounded-full bg-gradient-to-br from-pink-500 to-sky-500 text-white text-sm font-black transition-transform group-open:rotate-45"
+                >
+                  +
+                </span>
+              </summary>
+              <p className="mt-3 text-slate-700 leading-relaxed">{item.a}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
   )
 }
 

@@ -27,10 +27,10 @@ export function Header() {
             Shop
           </a>
           <a href="/#girls" className="hover:text-pink-600 transition">
-            Girl Caps
+            Shop Splash Caps
           </a>
-          <a href="/#boys" className="hover:text-pink-600 transition">
-            Boy Caps
+          <a href="/#faq" className="hover:text-pink-600 transition">
+            FAQ
           </a>
           <Link to="/style" className="hover:text-pink-600 transition">
             Style Ideas
